@@ -12,7 +12,7 @@ export default function Home() {
       {/* NAVBAR */}
       <nav className="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
         <h1 className="text-4xl font-bold tracking-wide" >
-          StackProof
+          SolProof
         </h1>
 
         <button
@@ -33,7 +33,7 @@ export default function Home() {
           className="text-4xl md:text-6xl font-bold leading-tight max-w-4xl"
         >
           Build Onchain Reputation  
-          Secured by Bitcoin
+          Secured by Solana
         </motion.h1>
 
         <motion.p
@@ -42,7 +42,7 @@ export default function Home() {
           transition={{ delay: 0.2, duration: 0.8 }}
           className="text-zinc-400 mt-6 text-lg max-w-2xl"
         >
-          A decentralized reputation layer for Web3 freelancers on Stacks.  
+          A decentralized reputation layer for Web3 freelancers on Solana.  
           Verify work, attach proof, and earn trust transparently.
         </motion.p>
 
@@ -75,7 +75,7 @@ export default function Home() {
 
         <div className="grid md:grid-cols-3 gap-12 text-center">
           {[
-            "Connect your Stacks wallet",
+            "Connect your Solana wallet",
             "Attach onchain proof of work",
             "Receive verified attestations"
           ].map((step, i) => (
@@ -107,7 +107,7 @@ export default function Home() {
 
           {connected ? (
             <div className="space-y-4 text-zinc-300">
-              <p>Wallet: SP2K...93X</p>
+              <p>Wallet: fhy2...93X</p>
               <p>Onchain Projects: 12</p>
               <p>Attestations: 28</p>
               <p>Trust Score: 87/100</p>
@@ -122,7 +122,7 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="text-center py-10 text-zinc-600 text-sm">
-        Built on Stacks • Secured by Bitcoin
+        Built on Solana • Secured by Solana
       </footer>
     </main>
   );
